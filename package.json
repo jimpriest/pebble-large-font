@@ -1,11 +1,11 @@
 {
   "name": "pebble-watchface",
-  "author": thecrumb",
-  "version": "1.0.1",
+  "author": "thecrumb",
+  "version": "1.0.2",
   "keywords": ["large font"],
   "pebble": {
     "displayName": "Large font watchface",
-    "uuid": "a0b1c2d3-e4f5-6789-abcd-ef0123456789",
+    "uuid": "74d260c1-fe97-4368-9af4-aa174762695b",
     "sdkVersion": "3",
     "targetPlatforms": ["flint"],
     "watchapp": {
