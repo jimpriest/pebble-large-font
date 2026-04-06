@@ -1,0 +1,24 @@
+{
+  "name": "pebble-watchface",
+  "author": "Your Name",
+  "version": "1.0.0",
+  "keywords": ["pebble-app"],
+  "pebble": {
+    "displayName": "Simple Watchface",
+    "uuid": "a0b1c2d3-e4f5-6789-abcd-ef0123456789",
+    "sdkVersion": "3",
+    "targetPlatforms": ["basalt"],
+    "watchapp": {
+      "watchface": true
+    },
+    "resources": {
+      "media": [
+        { "type": "bitmap", "name": "ICON_TIME",    "file": "images/icon_time.png" },
+        { "type": "bitmap", "name": "ICON_DATE",    "file": "images/icon_date.png" },
+        { "type": "bitmap", "name": "ICON_WEATHER", "file": "images/icon_weather.png" },
+        { "type": "bitmap", "name": "ICON_STEPS",   "file": "images/icon_steps.png" },
+        { "type": "bitmap", "name": "ICON_BATTERY", "file": "images/icon_battery.png" }
+      ]
+    }
+  }
+}
